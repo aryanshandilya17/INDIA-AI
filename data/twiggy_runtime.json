@@ -1,0 +1,140 @@
+{
+  "users": [
+    {
+      "id": "usr_eval_0267fee51a96",
+      "name": "Evaluator User",
+      "email": "usr_eval_0267fee51a96@eval.twiggy.local",
+      "password_hash": "22df648ff799db28007c7cb080f16ae1:1c78f71dd099641cf2884419b6728cb69f58a47776adc9c1dc2531035f7f341ee1e9ccf218ca61ad290b2936395ea4d1df9dee8a554c0680a11314dc37bdc7c6",
+      "delivery_address": "MG Road Central, Bengaluru",
+      "city": "Bengaluru",
+      "diet": "veg",
+      "allergens": [
+        "peanut"
+      ],
+      "default_budget": 500,
+      "is_eval": true,
+      "created_at": "2026-12-21T12:31:47.513Z"
+    },
+    {
+      "id": "usr_eval_ab6566ba8dc6",
+      "name": "Evaluator User",
+      "email": "usr_eval_ab6566ba8dc6@eval.twiggy.local",
+      "password_hash": "9500f429e3dea81f85d38c0ebff257b9:5fb2ff7253f84d3e3f3138a453db72901e9cb18dd09873307ad47cfa3c0f6186a76b2ab886b15f2891710cbb3668ad9b20c366d46402506049a8de934d5241c4",
+      "delivery_address": "MG Road Central, Bengaluru",
+      "city": "Bengaluru",
+      "diet": "veg",
+      "allergens": [
+        "peanut"
+      ],
+      "default_budget": 300,
+      "is_eval": true,
+      "created_at": "2026-12-21T12:34:15.180Z"
+    }
+  ],
+  "tokens": [
+    {
+      "token_hash": "e21ac3f370fe5c7af1988266e89bca6645a6d95f19b22656671da35357cc0a9a",
+      "user_id": "usr_eval_0267fee51a96",
+      "created_at": "2026-12-21T12:31:47.513Z",
+      "expires_at": "2026-12-28T12:31:47.513Z"
+    },
+    {
+      "token_hash": "d80a4114f2f6f6c9bd31554e54f1199e42c0aaba8153065c05b42c64df6cf30c",
+      "user_id": "usr_eval_ab6566ba8dc6",
+      "created_at": "2026-12-21T12:34:15.181Z",
+      "expires_at": "2026-12-28T12:34:15.181Z"
+    }
+  ],
+  "carts": {
+    "usr_eval_0267fee51a96": {
+      "user_id": "usr_eval_0267fee51a96",
+      "restaurant_id": null,
+      "items": [],
+      "updated_at": "2026-12-21T12:31:47.577Z"
+    },
+    "usr_eval_ab6566ba8dc6": {
+      "user_id": "usr_eval_ab6566ba8dc6",
+      "restaurant_id": null,
+      "items": [],
+      "updated_at": "2026-12-21T12:34:15.222Z"
+    }
+  },
+  "confirmations": [],
+  "orders": [],
+  "conversations": [
+    {
+      "id": "conv_ec72b83a7dc8",
+      "user_id": "usr_eval_ab6566ba8dc6",
+      "title": "Show me something spicy under 300 in Bengaluru, no p",
+      "state": "RESTAURANT_SELECTION",
+      "messages": [
+        {
+          "id": "msg_d97bc1e2453b",
+          "role": "user",
+          "content": "Show me something spicy under 300 in Bengaluru, no peanuts, I am vegetarian.",
+          "timestamp": "2026-12-21T12:34:15.220Z"
+        },
+        {
+          "id": "msg_362ec6bc2b51",
+          "role": "assistant",
+          "content": "I found a great spicy vegetarian option for you in Bengaluru under ₹300, completely free of peanuts:\n\n**Sweet Corner 85** (Rating: 4.6 ⭐ | ETA: 25 mins)\n- **Mysore Masala Dosa (Regular)** – ₹272\n  - Spice level: 4/5 🌶️\n  - Diet: Vegetarian, Allergen-free (No peanuts)\n\nWould you like me to add this to your cart?",
+          "timestamp": "2026-12-21T12:34:21.988Z",
+          "agent_state": "RESTAURANT_SELECTION",
+          "tool_trace": [
+            {
+              "id": "tr_446c9856",
+              "tool": "search_restaurants",
+              "args": {
+                "allergens": [
+                  "peanut"
+                ],
+                "budget": 300,
+                "city": "Bengaluru",
+                "cuisine": "South Indian",
+                "diet": "veg",
+                "spice_preference": 3
+              },
+              "ok": true,
+              "summary": "Found 1 matching restaurants in Bengaluru.",
+              "duration_ms": 2,
+              "timestamp": "2026-12-21T12:34:18.236Z"
+            }
+          ],
+          "suggested_dishes": [
+            {
+              "dish_id": "D2114",
+              "restaurant_id": "R085",
+              "restaurant_name": "Sweet Corner 85",
+              "name": "Mysore Masala Dosa (Regular)",
+              "price": 272,
+              "veg_type": "veg",
+              "jain_friendly": false,
+              "spice_level": 4,
+              "prep_minutes": 12,
+              "rating": 4.7,
+              "eta_minutes": 25,
+              "allergens": []
+            }
+          ]
+        }
+      ],
+      "updated_at": "2026-12-21T12:34:21.988Z",
+      "last_interaction_id": "v1_Chd4eHdwYTRxOElmdkpyZmNQMVpXazZBOBIXeWh3cGE1cTVOYTNaOXRNUHJhWEs2UUU"
+    },
+    {
+      "id": "conv_2490ece6fa67",
+      "user_id": "usr_eval_0267fee51a96",
+      "title": "hello",
+      "state": "DISCOVERY",
+      "messages": [
+        {
+          "id": "msg_4129d23ca0d6",
+          "role": "user",
+          "content": "hello",
+          "timestamp": "2026-12-21T12:31:47.573Z"
+        }
+      ],
+      "updated_at": "2026-12-21T12:31:47.573Z"
+    }
+  ]
+}

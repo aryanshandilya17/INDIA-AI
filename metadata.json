@@ -1,0 +1,6 @@
+{
+  "name": "India AI Open Showcase",
+  "description": "An interactive project showcase dashboard built for India AI Open by AccioJob, featuring live pipeline walkthroughs, evaluation benchmarks, architecture explorer, milestones, and judge presentation mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
